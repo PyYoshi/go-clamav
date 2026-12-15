@@ -8,10 +8,12 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Raise the Go toolchain floor to 1.27.4, which carries the fix for
-  GO-2026-6859 (`net/http`). Modules that depend on go-clamav need
-  `go 1.27.4` or later; older local toolchains fetch it automatically via
-  `GOTOOLCHAIN=auto`.
+- Raise the Go toolchain floor to 1.27.5, which carries the fixes for
+  GO-2026-6859 (`net/http`, fixed in 1.27.4) and for GO-2026-7037,
+  GO-2026-7038, GO-2026-7039 and GO-2026-7052 (`net/http`,
+  `encoding/json`, `mime/multipart`). Modules that depend on go-clamav
+  need `go 1.27.5` or later; older local toolchains fetch it automatically
+  via `GOTOOLCHAIN=auto`.
 
 ## [0.4.1] - 2026-10-23
 
